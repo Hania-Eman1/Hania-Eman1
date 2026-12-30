@@ -3,7 +3,7 @@ Hi, I'm Hania Eman 👋
 BS Computer Science Student | Aspiring Cybersecurity Professional
 3rd-year Computer Science student at COMSATS University Islamabad with a strong focus on cybersecurity, threat detection, and data protection. I build hands-on security labs, develop backend applications, and explore AI-driven optimization.
 
-🌐 Portfolio: <a href="https://github.io">hania-eman1.github.io</a>
+🌐 Portfolio: [hania-eman1.github.io](https://github.io)
 
 📧 Email: haniaeman533@gmail.com
 
